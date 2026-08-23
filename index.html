@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <title>Madeira e Cia - Promoção de Aniversário</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div class="container">
+        <h1>Madeira e Cia</h1>
+        <h2>Aproveite a Promoção de Aniversário da Madeira e Cia!!</h2>
+
+        <!-- formulário que envia os dados para o php processar -->
+        <form action="processa.php" method="POST">
+
+            <label for="txtNome">Nome do cliente:</label>
+            <input type="text" id="txtNome" name="txtNome" placeholder="Digite seu nome" required>
+
+            <label for="txtValorCompra">Valor da compra (R$):</label>
+            <input type="number"
+             id="txtValorCompra"
+             name="txtValorCompra"
+             placeholder="Ex: 500.00"
+             step="0.01"
+             min="0"
+             required>
+
+            <label for="cmbPag">Forma de pagamento:</label>
+            <select id="cmbPag" name="cmbPag" required>
+                <option value="">-- Selecione --</option>
+                <option value="deposito">Depósito (10% de desconto)</option>
+                <option value="boleto">Boleto (8% de desconto)</option>
+                <option value="cartaoCredito">Cartão de Crédito (sem desconto)</option>
+            </select>
+
+            <button type="submit">Calcular desconto</button>
+
+        </form>
+    </div>
+
+</body>
+</html>
